@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+    <div class="main">
+
+        <!-- Banner -->
+        <section id="about">
+            <div class="banner">
+                <img src="banner.jpg" alt="Fitness Club">
+                <div class="overlay">
+                    <h1>KampusFit Club</h1>
+                    <p>Train Better. Live Stronger.</p>
+                </div>
+            </div>
+            <h2>About Us</h2>
+            <p>
+                KampusFit Club promotes healthy lifestyles through sports,
+                fitness programmes and community activities.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card -->
+        <section id="coach">
+            <h2>Meet Our Coach</h2>
+            <div class="card">
+                <img src="coach.jpg" alt="Coach">
+                <h3>Ahmad Firdaus</h3>
+                <p class="title">Fitness Coach</p>
+                <p>
+                    Certified fitness trainer with 8 years of experience in
+                    strength training and wellness coaching.
+                </p>
+                <div class="social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+                <button>Contact</button>
+            </div>
+            <div class="card">
+                <img src="coach2.jpg" alt="Coach">
+                <h3>Abdul Malik</h3>
+                <p class="title">Assistant Coach</p>
+                <p>
+                    Experienced in group fitness and personal training,
+                    Helps members achieve their fitness goals.
+                </p>
+                <div class="social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+                <button>Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Form -->
+        <section id="join">
+            <h2>Join KampusFit Club</h2>
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+            <p id="progressText">0%</p>
+            <p id="readyMessage"></p>
+            <div class="form-container">
+                <img src="fitness.jpg" alt="Fitness Background">
+                <form id="memberForm">
+                    <h3>Membership Form</h3>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email" required>
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <select id="activity" required>
+                        <option value="">Select Activity</option>
+                        <option>Gym Workout</option>
+                        <option>Running</option>
+                        <option>Badminton</option>
+                        <option>Football</option>
+                    </select>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
