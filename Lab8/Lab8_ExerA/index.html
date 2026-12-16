@@ -1,25 +1,35 @@
 <!DOCTYPE html>
+<!-- Declares an HTML5 document so the browser uses standards mode. -->
 <html lang="en">
 <head>
+<!-- Character encoding supports symbols and international text. -->
 <meta charset="UTF-8">
+<!-- Makes the layout adapt to the device width on phones and tablets. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pantai Permai Resort</title>
 
+<!-- Bootstrap supplies the grid, responsive utilities, and interactive components. -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Project styles customize the Bootstrap-based resort page. -->
 <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
+<!-- Main navigation: sticky positioning keeps these section links available while scrolling. -->
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
     <div class="container">
+        <!-- Brand link returns visitors to the top of the page. -->
         <a class="navbar-brand" href="#">🌴 Pantai Permai Resort</a>
 
+        <!-- On smaller screens, this button toggles the collapsed navigation menu. -->
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
         </button>
 
+        <!-- The target ID must match the toggler's data-bs-target value above. -->
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
+                <!-- Each link navigates to the matching section ID in this page. -->
                 <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
                 <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                 <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
@@ -29,15 +39,18 @@
     </div>
 </nav>
 
+<!-- Hero image carousel: Bootstrap's data attributes connect controls to this carousel ID. -->
 <section id="home">
     <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
 
+        <!-- Indicator buttons select a slide by its zero-based position. -->
         <div class="carousel-indicators">
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
         </div>
 
+        <!-- Only one carousel-item is active initially; the theme stylesheet provides slide imagery. -->
         <div class="carousel-inner">
 
             <div class="carousel-item active">
@@ -72,6 +85,7 @@
 
         </div>
 
+        <!-- Previous/next controls change the visible item without leaving the page. -->
         <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon"></span>
         </button>
@@ -83,6 +97,7 @@
     </div>
 </section>
 
+<!-- Resort introduction: a responsive two-column row pairs copy with a styled banner. -->
 <section id="about" class="py-5">
     <div class="container">
         <div class="row align-items-center">
@@ -100,6 +115,7 @@
     </div>
 </section>
 
+<!-- Available rooms and prices: Bootstrap's row-cols utilities stack cards on narrow screens. -->
 <section id="rooms" class="py-5">
     <div class="container">
 
@@ -109,6 +125,7 @@
 
             <div class="col">
                 <div class="card h-100">
+                    <!-- Empty image region; room-header and room1 styles provide its presentation. -->
                     <div class="room-header room1"></div>
 
                     <div class="card-body">
@@ -123,6 +140,7 @@
 
             <div class="col">
                 <div class="card h-100">
+                    <!-- The room-specific class lets the stylesheet use a distinct room image. -->
                     <div class="room-header room2"></div>
 
                     <div class="card-body">
@@ -137,6 +155,7 @@
 
             <div class="col">
                 <div class="card h-100">
+                    <!-- The room-specific class lets the stylesheet use a distinct room image. -->
                     <div class="room-header room3"></div>
 
                     <div class="card-body">
@@ -153,12 +172,14 @@
     </div>
 </section>
 
+<!-- Special offer modal: the button's target ID opens the matching Bootstrap modal below. -->
 <div class="text-center mb-5">
     <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#offerModal">
         Today's Offer
     </button>
 </div>
 
+<!-- Modal content is hidden until activated by its data-bs-toggle trigger. -->
 <div class="modal fade" id="offerModal">
     <div class="modal-dialog">
         <div class="modal-content">
@@ -176,6 +197,7 @@
     </div>
 </div>
 
+<!-- Frequently asked questions: accordion buttons expand and collapse their corresponding answers. -->
 <section class="container py-5">
     <h2 class="text-center mb-4">Frequently Asked Questions</h2>
 
@@ -183,6 +205,7 @@
 
         <div class="accordion-item">
             <h2 class="accordion-header">
+                <!-- The target selector below identifies the answer panel to toggle. -->
                 <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
                     What time is check-in?
                 </button>
@@ -212,25 +235,30 @@
     </div>
 </section>
 
+<!-- Booking enquiry form: required fields use native constraints and Bootstrap feedback styling. -->
 <section id="contact" class="container py-5">
 
     <h2 class="text-center mb-4">Booking Enquiry</h2>
 
+    <!-- novalidate suppresses browser popups so the linked theme.js can display custom feedback. -->
     <form class="needs-validation row g-3" novalidate>
 
         <div class="col-md-6">
+            <!-- Labels describe their controls; required attributes mark mandatory values. -->
             <label class="form-label">Full Name</label>
             <input type="text" class="form-control" required>
             <div class="invalid-feedback">Please enter your name.</div>
         </div>
 
         <div class="col-md-6">
+            <!-- type=email enables email-format checking as part of built-in form validation. -->
             <label class="form-label">Email Address</label>
             <input type="email" class="form-control" required>
             <div class="invalid-feedback">Please enter a valid email.</div>
         </div>
 
         <div class="col-md-6">
+            <!-- The empty first option forces a deliberate room selection. -->
             <label class="form-label">Room Type</label>
 
             <select class="form-select" required>
@@ -244,6 +272,7 @@
         </div>
 
         <div class="col-md-6">
+            <!-- The input group visually prefixes the optional numeric budget with the currency. -->
             <label class="form-label">Budget</label>
 
             <div class="input-group">
@@ -265,12 +294,14 @@
 
     </form>
 
+    <!-- Initially hidden; the form script can reveal this message after successful submission. -->
     <div id="successMessage" class="alert alert-success mt-3 d-none">
         Booking enquiry submitted successfully!
     </div>
 
 </section>
 
+<!-- Footer provides location, in-page navigation, and a year value filled by the project script. -->
 <footer class="text-center text-white py-4">
     <h2>Pantai Permai Resort</h2>
     <p>Kuala Terengganu, Terengganu</p>
@@ -283,7 +314,9 @@
     <p>&copy; <span id="year"></span> Pantai Permai Resort</p>
 </footer>
 
+<!-- Bootstrap bundle includes the JavaScript needed for the navbar, carousel, modal, and accordion. -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Project script handles page behaviors such as form feedback and the footer year. -->
 <script src="js/theme.js"></script>
 
 </body>
