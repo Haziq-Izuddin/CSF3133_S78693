@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
+/* Theme colors and typography */
 :root{
     --bs-primary:#0E7490;
     --bs-primary-rgb:14,116,144;
@@ -9,20 +10,24 @@
     --brand-accent:#F2B544;
 }
 
+/* Smooth scrolling */
 html{
     scroll-behavior:smooth;
 }
 
+/* Page defaults */
 body{
     font-family:var(--bs-body-font-family);
     background:var(--brand-sand);
     overflow-x:hidden;
 }
 
+/* Navigation bar */
 .navbar{
     background:var(--brand-dark);
 }
 
+/* Hero carousel slides */
 .hero-slide{
     height:80vh;
     display:flex;
@@ -42,6 +47,7 @@ body{
     background:linear-gradient(135deg,#F2B544,#0E7490);
 }
 
+/* Text overlay on hero slides */
 .overlay{
     background:rgba(0,0,0,.35);
     padding:25px;
@@ -50,12 +56,14 @@ body{
     color:white;
 }
 
+/* About section banner */
 .about-banner{
     height:300px;
     border-radius:10px;
     background:linear-gradient(135deg,#0E7490,#38BDF8);
 }
 
+/* Room card headers */
 .room-header{
     height:200px;
 }
@@ -72,6 +80,7 @@ body{
     background:linear-gradient(135deg,#F2B544,#0E7490);
 }
 
+/* Brand button styles */
 .btn-brand{
     background:var(--brand-accent);
     border:none;
@@ -82,6 +91,7 @@ body{
     background:#d89d2d;
 }
 
+/* Card styling and hover effect */
 .card{
     border:none;
     transition:.3s;
@@ -92,6 +102,7 @@ body{
     transform:translateY(-5px);
 }
 
+/* Footer styles */
 footer{
     background:var(--brand-dark);
 }
