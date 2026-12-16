@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root{
+    --bs-primary:#0E7490;
+    --bs-primary-rgb:14,116,144;
+    --bs-body-font-family:'Poppins',sans-serif;
+    --brand-dark:#0B3C49;
+    --brand-sand:#FDF6E7;
+    --brand-accent:#F2B544;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:var(--bs-body-font-family);
+    background:var(--brand-sand);
+    overflow-x:hidden;
+}
+
+.navbar{
+    background:var(--brand-dark);
+}
+
+.hero-slide{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.slide1{
+    background:linear-gradient(135deg,#0E7490,#38BDF8);
+}
+
+.slide2{
+    background:linear-gradient(135deg,#0B3C49,#0E7490);
+}
+
+.slide3{
+    background:linear-gradient(135deg,#F2B544,#0E7490);
+}
+
+.overlay{
+    background:rgba(0,0,0,.35);
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    color:white;
+}
+
+.about-banner{
+    height:300px;
+    border-radius:10px;
+    background:linear-gradient(135deg,#0E7490,#38BDF8);
+}
+
+.room-header{
+    height:200px;
+}
+
+.room1{
+    background:linear-gradient(135deg,#0E7490,#38BDF8);
+}
+
+.room2{
+    background:linear-gradient(135deg,#0B3C49,#0E7490);
+}
+
+.room3{
+    background:linear-gradient(135deg,#F2B544,#0E7490);
+}
+
+.btn-brand{
+    background:var(--brand-accent);
+    border:none;
+    color:black;
+}
+
+.btn-brand:hover{
+    background:#d89d2d;
+}
+
+.card{
+    border:none;
+    transition:.3s;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    background:var(--brand-dark);
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
