@@ -1,0 +1,21 @@
+Error 1 (store.html, Line 6): rel="stylesheets" -> rel="stylesheet"
+Error 2 (store.html, Line 6-7): theme.css linked before Bootstrap CSS -> linked after Bootstrap CSS
+Error 3 (store.html, Line 8): bootstrap.min.cs -> bootstrap.min.css
+Error 4 (store.html): Missing viewport meta tag
+Error 5 (store.html, Line 9): Script in <head> -> moved before </body> with bootstrap.bundle.min.js
+Error 6 (store.html, Line 12): Missing navbar-expand-lg class
+Error 7 (store.html, Line 14): data-toggle -> data-bs-toggle
+Error 8 (store.html, Line 15): data-target -> data-bs-target
+Error 9 (store.html, Line 26): .row not inside a .container
+Error 10 (store.html, Line 27): col-md-13 -> col-md-12 (12-column grid max is 12)
+Error 11 (store.html, Line 30): Missing img-fluid class
+Error 12 (store.html, Line 30): Missing alt attribute
+Error 13 (store.html, Line 41): btn-primary-btn -> btn-primary
+Error 14 (store.html, Line 50): btn-primary-btn -> btn-primary
+Error 15 (store.html, Line 59): btn-primary-btn -> btn-primary
+Error 16 (store.html, Line 68): form-controls -> form-control
+Error 17 (theme.css, Line 1): root -> :root
+Error 18 (theme.css, Line 2): Missing semicolon after --bs-primary: #FF5722
+Error 19 (theme.css, Line 7): text-align: centre -> text-align: center
+Error 20 (theme.css, Line 10): Missing semicolon after margin-bottom: 20px
+Error 21 (theme.css, Line 13): .card:hovered -> .card:hover
